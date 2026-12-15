@@ -43,10 +43,10 @@ th{font-weight:900}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:16px;background:linear-gradient(180deg,#FF7FAA,#FF4F8B);color:#fff;text-decoration:none;font-weight:900;box-shadow:0 4px 0 #C72A63}
 .btn.alt{background:var(--soft);color:var(--text);box-shadow:none}
-.tiles{display:flex;gap:6px;margin:4px 0 16px}
+.tiles{display:flex;gap:5px;margin:4px 0 16px;flex-wrap:wrap}
 .tiles span{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:22px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.2)}
 .tiles .g{background:var(--ok)}.tiles .o{background:var(--mid)}.tiles .p{background:var(--pink)}
 footer{color:var(--on-bg-sub);font-size:13px;font-weight:700;text-align:center;margin-top:28px}
 footer a{color:var(--on-bg)}
 hr{border:0;border-top:2px solid var(--line);margin:30px 0}
-@media (max-width:480px){.card{padding:22px 18px}h1{font-size:26px}.tiles span{width:34px;height:34px;font-size:19px}}
+@media (max-width:480px){.card{padding:22px 18px}h1{font-size:26px}.tiles span{width:30px;height:30px;font-size:17px;border-radius:8px}}
