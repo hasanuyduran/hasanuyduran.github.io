@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aigamer.harfhane",
+      "sha256_cert_fingerprints": [
+        "B7:E0:C8:00:06:CA:FA:10:F7:5E:CE:8C:A6:6A:36:5D:1E:71:47:80:EC:54:0E:0C:68:2B:D6:C1:B6:7A:EB:1B",
+        "C9:20:5F:40:19:34:3E:39:48:E2:1E:AD:B7:9E:35:B5:E2:59:35:5D:F8:9B:0F:1E:CA:AA:AD:8B:7D:CB:40:A6"
+      ]
+    }
+  }
+]
